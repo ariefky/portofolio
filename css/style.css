@@ -1,0 +1,211 @@
+/* ============================================================
+   Portofolio — terinspirasi dari juliannmapletoft.com/about-4
+   Font: Playfair Display (heading serif), League Spartan (sub),
+   Arial (body). Warna: teks #3C3C3C, link #116DFF, aksen #FA895E.
+   ============================================================ */
+
+:root {
+  --text: #3C3C3C;
+  --text-light: #626E9E;
+  --link: #116DFF;
+  --accent: #FA895E;
+  --bg: #FFFFFF;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-spartan: "League Spartan", "Helvetica Neue", Arial, sans-serif;
+  --font-body: Arial, Helvetica, sans-serif;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-body);
+  color: var(--text);
+  background: var(--bg);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+img { max-width: 100%; display: block; }
+
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* ---------------- HEADER ---------------- */
+#site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid #eee;
+}
+
+.header-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 14px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--text);
+}
+.brand:hover { text-decoration: none; }
+
+.brand-logo { display: flex; align-items: center; }
+
+.brand-name {
+  font-family: var(--font-serif);
+  font-size: 22px;
+  font-weight: 500;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 32px;
+}
+
+nav a {
+  font-family: var(--font-spartan);
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--text);
+  padding-bottom: 4px;
+  border-bottom: 2px solid transparent;
+}
+nav a:hover {
+  color: var(--link);
+  text-decoration: none;
+  border-bottom-color: var(--link);
+}
+nav a.active {
+  color: var(--link);
+  border-bottom-color: var(--link);
+}
+
+/* ---------------- MAIN ---------------- */
+main { max-width: 1000px; margin: 0 auto; padding: 0 24px; }
+
+.section-about { padding: 72px 0 40px; }
+
+.page-title {
+  font-family: var(--font-serif);
+  font-size: 56px;
+  font-weight: 400;
+  color: var(--text);
+  margin-bottom: 48px;
+  line-height: 1.1;
+}
+
+/* Baris foto profil (3 kolom) */
+.photo-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 64px;
+}
+
+.photo img {
+  width: 100%;
+  aspect-ratio: 336 / 393;
+  object-fit: cover;
+  border-radius: 4px;
+  box-shadow: 0 4px 18px rgba(60, 60, 60, 0.12);
+}
+
+/* Blok bio: subheading kapital + paragraf */
+.bio-block { margin-bottom: 56px; max-width: 720px; }
+
+.bio-block h3 {
+  font-family: var(--font-spartan);
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  color: var(--text-light);
+  margin-bottom: 18px;
+}
+
+.bio-block p {
+  font-size: 17px;
+  color: var(--text);
+}
+
+/* Section Work (placeholder) */
+.section-work { padding: 40px 0 80px; }
+.work-note {
+  font-size: 17px;
+  color: var(--text-light);
+  border-left: 3px solid var(--accent);
+  padding-left: 16px;
+}
+
+/* ---------------- FOOTER ---------------- */
+footer {
+  border-top: 1px solid #eee;
+  padding: 64px 24px 48px;
+  text-align: center;
+}
+
+.footer-inner { max-width: 700px; margin: 0 auto; }
+
+.footer-title {
+  font-family: var(--font-serif);
+  font-size: 36px;
+  font-weight: 400;
+  color: var(--text);
+  margin-bottom: 12px;
+}
+
+.footer-tagline {
+  font-family: var(--font-spartan);
+  font-size: 22px;
+  font-weight: 300;
+  color: var(--text);
+  margin-bottom: 28px;
+}
+
+.footer-email {
+  font-family: var(--font-serif);
+  font-size: 22px;
+  font-weight: 400;
+  margin-bottom: 32px;
+}
+.footer-email a { color: var(--link); }
+
+.social-bar {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.social-bar a {
+  display: inline-block;
+  border-radius: 50%;
+  padding: 4px;
+  transition: transform 0.15s ease;
+}
+.social-bar a:hover {
+  transform: translateY(-3px);
+  text-decoration: none;
+}
+.social-bar svg:hover { fill: var(--link) !important; }
+
+/* ---------------- RESPONSIVE ---------------- */
+@media (max-width: 720px) {
+  .page-title { font-size: 40px; }
+  .photo-row { grid-template-columns: 1fr; max-width: 380px; margin-left: auto; margin-right: auto; }
+  .header-inner { flex-direction: column; gap: 8px; }
+  nav ul { gap: 20px; }
+  .footer-tagline { font-size: 18px; }
+}
