@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>About | [Nama Kamu]</title>
+<title data-i18n="title">Tentang | [Nama Kamu]</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=League+Spartan:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -23,37 +23,43 @@
       </span>
       <span class="brand-name">[Nama Kamu]</span>
     </a>
-    <nav aria-label="Site">
-      <ul>
-        <li><a href="#work">Work</a></li>
-        <li><a href="#about" class="active">About</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
+    <div class="header-right">
+      <nav aria-label="Navigasi Situs" data-i18n="nav_label" data-i18n-attr="aria-label">
+        <ul>
+          <li><a href="#work" data-i18n="nav_work">Karya</a></li>
+          <li><a href="#about" class="active" data-i18n="nav_about">Tentang</a></li>
+          <li><a href="#contact" data-i18n="nav_contact">Kontak</a></li>
+        </ul>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Pilihan bahasa">
+        <button type="button" class="lang-btn active" data-lang="id" aria-pressed="true">ID</button>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
   </div>
 </header>
 
 <!-- ================= MAIN ================= -->
 <main>
   <section id="about" class="section-about">
-    <h2 class="page-title">About me!</h2>
+    <h2 class="page-title" data-i18n="about_title">Tentang Saya!</h2>
 
     <!-- Foto profil -->
     <div class="photo-row">
       <figure class="photo">
-        <img src="assets/foto-1.svg" alt="Foto 1">
+        <img src="assets/foto-1.svg" alt="Foto 1" data-i18n="photo1_alt" data-i18n-attr="alt">
       </figure>
       <figure class="photo">
-        <img src="assets/foto-2.svg" alt="Foto 2">
+        <img src="assets/foto-2.svg" alt="Foto 2" data-i18n="photo2_alt" data-i18n-attr="alt">
       </figure>
       <figure class="photo">
-        <img src="assets/foto-3.svg" alt="Foto 3">
+        <img src="assets/foto-3.svg" alt="Foto 3" data-i18n="photo3_alt" data-i18n-attr="alt">
       </figure>
     </div>
 
     <div class="bio-block">
-      <h3>GETTING STARTED</h3>
-      <p>
+      <h3 data-i18n="bio1_heading">MEMULAI</h3>
+      <p data-i18n="bio1_text">
         [Tulis paragraf pembuka di sini: sejak kapan kamu tertarik di bidang ini,
         apa yang memicu ketertarikanmu, dan bagaimana perjalanan awalmu.
         Contoh: "Saya selalu tertarik pada kreativitas dan teknologi, tapi
@@ -63,8 +69,8 @@
     </div>
 
     <div class="bio-block">
-      <h3>FINDING [BIDANGMU]</h3>
-      <p>
+      <h3 data-i18n="bio2_heading">MENEMUKAN [BIDANGMU]</h3>
+      <p data-i18n="bio2_text">
         [Tulis paragraf kedua di sini: pengalaman, proyek, pendidikan, dan
         skill yang sudah kamu kuasai. Contoh: "Saya pernah mengerjakan
         berbagai proyek pribadi dan mengasah kemampuan di bidang logo design,
@@ -73,8 +79,8 @@
     </div>
 
     <div class="bio-block">
-      <h3>MOVING FORWARD</h3>
-      <p>
+      <h3 data-i18n="bio3_heading">MELANGKAH MAJU</h3>
+      <p data-i18n="bio3_text">
         [Tulis paragraf penutup di sini: nilai yang kamu pegang, apa yang
         ingin kamu capai ke depannya, dan ajakan untuk berkolaborasi.
         Contoh: "Memahami kebutuhan pengguna, menerima masukan, dan terus
@@ -87,8 +93,8 @@
 
   <!-- ============ WORK (placeholder section) ============ -->
   <section id="work" class="section-work">
-    <h2 class="page-title">My Work</h2>
-    <p class="work-note">
+    <h2 class="page-title" data-i18n="work_title">Karyaku</h2>
+    <p class="work-note" data-i18n="work_note">
       [Tempat daftar proyek/portofolio. Tambahkan grid kartu proyek di sini.]
     </p>
   </section>
@@ -97,8 +103,8 @@
 <!-- ================= FOOTER / CONTACT ================= -->
 <footer id="contact">
   <div class="footer-inner">
-    <h6 class="footer-title">Let's connect!</h6>
-    <p class="footer-tagline">Feel free to get in touch for collaborations or to just say hi!</p>
+    <h6 class="footer-title" data-i18n="footer_title">Mari terhubung!</h6>
+    <p class="footer-tagline" data-i18n="footer_tagline">Jangan ragu menghubungi saya untuk kolaborasi atau sekadar menyapa!</p>
     <h6 class="footer-email">
       <a href="mailto:emailkamu@gmail.com">emailkamu@gmail.com</a>
     </h6>
@@ -121,5 +127,6 @@
   </div>
 </footer>
 
+<script src="js/main.js"></script>
 </body>
 </html>
